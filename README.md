@@ -18,6 +18,9 @@
 
 <p align="center"><img src="assets/demo.svg" alt="repo-sentinel scanning an intentionally insecure demo repository" width="100%"></p>
 
+
+Created by [@qyyur](https://t.me/qyyur).
+
 ## Features
 
 | | |
@@ -150,3 +153,7 @@ repo-sentinel is a read-only, defensive tool and never transmits data. See [SECU
 ## License
 
 [MIT](LICENSE) © Abzarino Security
+
+## Creator
+
+Created by [@qyyur](https://t.me/qyyur) · Telegram: https://t.me/qyyur
