@@ -1,0 +1,49 @@
+name: "repo-sentinel"
+description: "Find leaked secrets, risky GitHub Actions workflows and insecure Dockerfiles; upload SARIF to Code Scanning"
+author: "Abzarino Security"
+branding:
+  icon: "lock"
+  color: "blue"
+inputs:
+  path:
+    description: "Directory to scan"
+    default: "."
+  fail-on:
+    description: "Fail at or above this severity (info|low|medium|high|critical|none)"
+    default: "high"
+  baseline:
+    description: "Optional baseline JSON of accepted findings"
+    default: ""
+  sarif-file:
+    description: "SARIF output path"
+    default: "repo-sentinel.sarif"
+  upload-sarif:
+    description: "Upload SARIF to GitHub Code Scanning (needs security-events: write)"
+    default: "true"
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install repo-sentinel
+      shell: bash
+      run: python -m pip install --quiet "${GITHUB_ACTION_PATH}"
+    - name: Scan
+      shell: bash
+      env:
+        RS_PATH: ${{ inputs.path }}
+        RS_FAIL_ON: ${{ inputs.fail-on }}
+        RS_BASELINE: ${{ inputs.baseline }}
+        RS_SARIF: ${{ inputs.sarif-file }}
+      run: |
+        extra=()
+        if [ -n "$RS_BASELINE" ]; then extra+=(--baseline "$RS_BASELINE"); fi
+        repo-sentinel "$RS_PATH" "${extra[@]}" --format sarif --output "$RS_SARIF" --fail-on none
+        repo-sentinel "$RS_PATH" "${extra[@]}" --fail-on "$RS_FAIL_ON"
+    - name: Upload SARIF
+      if: always() && inputs.upload-sarif == 'true'
+      uses: github/codeql-action/upload-sarif@v3
+      with:
+        sarif_file: ${{ inputs.sarif-file }}
+        category: repo-sentinel

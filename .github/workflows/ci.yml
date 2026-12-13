@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Self-scan working tree (must be clean)
+        run: repo-sentinel . --fail-on low
+      - name: Self-scan full git history
+        run: repo-sentinel . --history --fail-on high
+      - name: Demo repo must be detected + SARIF valid
+        run: |
+          python examples/generate_demo_repo.py /tmp/demo
+          if repo-sentinel /tmp/demo --no-color; then echo "expected findings"; exit 1; fi
+          repo-sentinel /tmp/demo -f sarif -o demo.sarif --fail-on none
+          python -c "import json; d=json.load(open('demo.sarif')); assert d['version']=='2.1.0' and d['runs'][0]['results']"

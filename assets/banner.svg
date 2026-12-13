@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="repo-sentinel">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a12"/><stop offset="0.55" stop-color="#0c1222"/><stop offset="1" stop-color="#120a1f"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+  <radialGradient id="glow" cx="0.82" cy="0.45" r="0.42"><stop offset="0" stop-color="#34d399" stop-opacity="0.35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+</defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="20" fill="url(#grid)"/>
+<rect width="1280" height="420" rx="20" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+<g transform="translate(1010,210)">
+  <circle r="128" fill="none" stroke="url(#ac)" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="4 10"/>
+  <circle r="96" fill="none" stroke="url(#ac)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M0-74 L62-50 V4 C62 46 34 70 0 86 C-34 70 -62 46 -62 4 V-50 Z" fill="#0b1020" stroke="url(#ac)" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="-26" y="-10" width="52" height="42" rx="8" fill="none" stroke="#e6edf3" stroke-width="5"/><path d="M-15 -10 V-24 a15 15 0 0 1 30 0 V-10" fill="none" stroke="#60a5fa" stroke-width="5"/><circle cy="8" r="6" fill="#34d399"/><path d="M0 12 V22" stroke="#34d399" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="96" y="104" font-family="JetBrains Mono,Menlo,Consolas,monospace" font-size="17" fill="#60a5fa" letter-spacing="3">DEVSECOPS · OPEN SOURCE</text>
+<text x="94" y="180" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="74" font-weight="800" fill="#f5f7fb" letter-spacing="-1.5">repo-sentinel</text>
+<rect x="96" y="204" width="120" height="5" rx="2.5" fill="url(#ac)"/>
+<text x="96" y="252" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#aeb8cc">Stop leaked keys, poisoned CI and root containers before they ship</text>
+<text x="96" y="286" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#77829a">55+ secret detectors · git history · GitHub Actions · Dockerfiles · pre-commit</text>
+<g transform="translate(96,318)"><rect width="102" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.45"/><text x="51" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">73 rules</text></g><g transform="translate(212,318)"><rect width="128" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.45"/><text x="64" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">SARIF 2.1.0</text></g><g transform="translate(354,318)"><rect width="111" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.45"/><text x="56" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">zero deps</text></g><g transform="translate(479,318)"><rect width="120" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.45"/><text x="60" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">pre-commit</text></g><g transform="translate(613,318)"><rect width="145" height="36" rx="18" fill="#ffffff" fill-opacity="0.05" stroke="#60a5fa" stroke-opacity="0.45"/><text x="72" y="23.5" text-anchor="middle" font-size="15" fill="#e6edf3" font-family="JetBrains Mono,Menlo,Consolas,monospace">GitHub Action</text></g>
+</svg>

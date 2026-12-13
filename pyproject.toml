@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-sentinel"
+version = "1.0.0"
+description = "Zero-dependency scanner for leaked secrets, git history, GitHub Actions supply-chain risks and insecure Dockerfiles. SARIF ready."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abzarino Security" }]
+keywords = ["secrets", "secret-scanning", "github-actions", "dockerfile", "sarif", "devsecops", "pre-commit", "supply-chain-security"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+repo-sentinel = "reposentinel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/iliyaghobady403-ops/repo-sentinel"
+Issues = "https://github.com/iliyaghobady403-ops/repo-sentinel/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

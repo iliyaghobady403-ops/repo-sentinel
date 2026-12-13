@@ -1,0 +1,2 @@
+# Intentional test vectors for the secret detectors
+tests/test_secrets.py

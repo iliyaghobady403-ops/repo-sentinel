@@ -1,0 +1,6 @@
+- id: repo-sentinel
+  name: repo-sentinel (secrets, workflows, Dockerfiles in staged changes)
+  entry: repo-sentinel --staged --fail-on high
+  language: python
+  pass_filenames: false
+  always_run: true

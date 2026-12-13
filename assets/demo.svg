@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1156" height="1119" viewBox="0 0 1156 1119" role="img" aria-label="repo-sentinel — demo-repo">
+<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#161b26"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1155" height="1118" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5h1131a12 12 0 0 1 12 12v22.5h-1155v-22.5a12 12 0 0 1 12-12z" fill="url(#bar)"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="578" y="22" fill="#8b949e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle">repo-sentinel — demo-repo</text>
+<g font-family="JetBrains Mono,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.6">
+<text x="22.0" y="65" fill="#5ff0a8" font-weight="700" xml:space="preserve">$</text>
+<text x="38.8" y="65" fill="#c9d1d9" font-weight="700" xml:space="preserve">repo-sentinel .</text>
+<text x="22.0" y="103" fill="#82b1ff" font-weight="700" xml:space="preserve">◆ repo-sentinel</text>
+<text x="156.4" y="103" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">v1.0.0  ·  secrets · GitHub Actions · Dockerfiles</text>
+<text x="38.8" y="122" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">mode: filesystem · scanned 5 file(s)</text>
+<rect x="22.0" y="146.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="160" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="160" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC012</text>
+<text x="173.2" y="160" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="160" fill="#82b1ff" xml:space="preserve">.env:1</text>
+<text x="114.4" y="179" fill="#c9d1d9" xml:space="preserve">Hardcoded openai api key detected</text>
+<text x="408.4" y="179" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ sk-p…****** (52 chars)</text>
+<rect x="22.0" y="184.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="198" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="198" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA002</text>
+<text x="173.2" y="198" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="198" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:13</text>
+<text x="114.4" y="217" fill="#c9d1d9" xml:space="preserve">pull_request_target job checks out the PR head — untrusted code runs with secrets</text>
+<text x="811.6" y="217" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ref: ${{ github.event.pull_request.h</text>
+<rect x="22.0" y="222.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="236" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="236" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC001</text>
+<text x="173.2" y="236" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="236" fill="#82b1ff" xml:space="preserve">app/config.py:2</text>
+<text x="114.4" y="255" fill="#c9d1d9" xml:space="preserve">Hardcoded aws access key id detected</text>
+<text x="433.6" y="255" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ AKIA…****** (20 chars)</text>
+<rect x="22.0" y="260.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="274" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="274" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC002</text>
+<text x="173.2" y="274" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="274" fill="#82b1ff" xml:space="preserve">app/config.py:3</text>
+<text x="114.4" y="293" fill="#c9d1d9" xml:space="preserve">Hardcoded aws secret access key detected</text>
+<text x="467.2" y="293" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ q8Lr…****** (40 chars)</text>
+<rect x="22.0" y="298.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="312" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="312" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC018</text>
+<text x="173.2" y="312" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="312" fill="#82b1ff" xml:space="preserve">app/config.py:4</text>
+<text x="114.4" y="331" fill="#c9d1d9" xml:space="preserve">Hardcoded stripe live secret key detected</text>
+<text x="475.6" y="331" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ sk_l…****** (32 chars)</text>
+<rect x="22.0" y="336.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="350" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="350" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC006</text>
+<text x="173.2" y="350" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="350" fill="#82b1ff" xml:space="preserve">app/config.py:5</text>
+<text x="114.4" y="369" fill="#c9d1d9" xml:space="preserve">Hardcoded github pat classic detected</text>
+<text x="442.0" y="369" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ghp_…****** (40 chars)</text>
+<rect x="22.0" y="374.5" width="84.0" height="18" rx="3" fill="#e5374f"/>
+<text x="30.4" y="388" fill="#ffffff" font-weight="700" xml:space="preserve">CRITICAL </text>
+<text x="114.4" y="388" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC046</text>
+<text x="173.2" y="388" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="388" fill="#82b1ff" xml:space="preserve">deploy/id_deploy:1</text>
+<text x="114.4" y="407" fill="#c9d1d9" xml:space="preserve">Hardcoded private key detected</text>
+<text x="383.2" y="407" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ----…****** (35 chars)</text>
+<text x="30.4" y="426" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="426" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA001</text>
+<text x="173.2" y="426" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="426" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:15</text>
+<text x="114.4" y="445" fill="#c9d1d9" xml:space="preserve">&#x27;some-org/label-bot&#x27; follows the moving branch &#x27;main&#x27; — any push to it runs in your CI</text>
+<text x="853.6" y="445" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ - uses: some-org/label-bot@main</text>
+<text x="30.4" y="464" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="464" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA003</text>
+<text x="173.2" y="464" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="464" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:18</text>
+<text x="114.4" y="483" fill="#c9d1d9" xml:space="preserve">&#x27;github.event.issue.title&#x27; is attacker-controlled and expanded inside a script</text>
+<text x="786.4" y="483" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ echo &quot;Thanks for: ${{ github.event.issu</text>
+<text x="30.4" y="502" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="502" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR004</text>
+<text x="173.2" y="502" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="502" fill="#82b1ff" xml:space="preserve">Dockerfile:2</text>
+<text x="114.4" y="521" fill="#c9d1d9" xml:space="preserve">ENV &#x27;API_TOKEN&#x27; bakes a secret value into an image layer</text>
+<text x="601.6" y="521" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ENV API_TOKEN=***</text>
+<text x="30.4" y="540" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="540" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR002</text>
+<text x="173.2" y="540" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="540" fill="#82b1ff" xml:space="preserve">Dockerfile:5</text>
+<text x="114.4" y="559" fill="#c9d1d9" xml:space="preserve">remote script is executed without verification</text>
+<text x="517.6" y="559" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ RUN curl -fsSL https://example.com/setup.sh | bash</text>
+<text x="30.4" y="578" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="578" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC025</text>
+<text x="173.2" y="578" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="578" fill="#82b1ff" xml:space="preserve">app/config.py:6</text>
+<text x="114.4" y="597" fill="#c9d1d9" xml:space="preserve">Hardcoded telegram bot token detected</text>
+<text x="442.0" y="597" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ 7012…****** (46 chars)</text>
+<text x="30.4" y="616" fill="#ff7a93" font-weight="700" xml:space="preserve">HIGH     </text>
+<text x="114.4" y="616" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC048</text>
+<text x="173.2" y="616" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="616" fill="#82b1ff" xml:space="preserve">app/config.py:7</text>
+<text x="114.4" y="635" fill="#c9d1d9" xml:space="preserve">Hardcoded database url with password detected</text>
+<text x="509.2" y="635" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ S3cr…****** (14 chars)</text>
+<text x="30.4" y="654" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="654" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA001</text>
+<text x="173.2" y="654" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="654" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:14</text>
+<text x="114.4" y="673" fill="#c9d1d9" xml:space="preserve">&#x27;tj-actions/changed-files@v44&#x27; is a mutable tag; a compromised tag can run arbitrary code in your CI</text>
+<text x="971.2" y="673" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ - uses: tj-action</text>
+<text x="30.4" y="692" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="692" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA005</text>
+<text x="173.2" y="692" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="692" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:19</text>
+<text x="114.4" y="711" fill="#c9d1d9" xml:space="preserve">secret is written to the job log</text>
+<text x="400.0" y="711" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ echo ${{ secrets.DEPLOY_TOKEN }}</text>
+<text x="30.4" y="730" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="730" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR001</text>
+<text x="173.2" y="730" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="730" fill="#82b1ff" xml:space="preserve">Dockerfile:1</text>
+<text x="114.4" y="749" fill="#c9d1d9" xml:space="preserve">no USER instruction in the final stage — the container runs as root</text>
+<text x="694.0" y="749" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ USER &lt;missing&gt;</text>
+<text x="30.4" y="768" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="768" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR003</text>
+<text x="173.2" y="768" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="768" fill="#82b1ff" xml:space="preserve">Dockerfile:4</text>
+<text x="114.4" y="787" fill="#c9d1d9" xml:space="preserve">ADD downloads a remote file with no checksum</text>
+<text x="500.8" y="787" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ADD https://example.com/tools/installer.tar.gz /opt/</text>
+<text x="30.4" y="806" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="806" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR006</text>
+<text x="173.2" y="806" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="806" fill="#82b1ff" xml:space="preserve">Dockerfile:6</text>
+<text x="114.4" y="825" fill="#c9d1d9" xml:space="preserve">files are made world-writable</text>
+<text x="374.8" y="825" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ RUN chmod -R 777 /app</text>
+<text x="30.4" y="844" fill="#ffe08a" font-weight="700" xml:space="preserve">MEDIUM   </text>
+<text x="114.4" y="844" fill="#c9d1d9" font-weight="700" xml:space="preserve">SEC100</text>
+<text x="173.2" y="844" fill="#e0a8ff" xml:space="preserve">secret        </text>
+<text x="299.2" y="844" fill="#82b1ff" xml:space="preserve">app/config.py:8</text>
+<text x="114.4" y="863" fill="#c9d1d9" xml:space="preserve">&#x27;session_secret&#x27; holds a high-entropy value (entropy 4.17 bits/char)</text>
+<text x="702.4" y="863" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ f9A2…****** (18 chars)</text>
+<text x="30.4" y="882" fill="#89f0ff" font-weight="700" xml:space="preserve">LOW      </text>
+<text x="114.4" y="882" fill="#c9d1d9" font-weight="700" xml:space="preserve">GHA004</text>
+<text x="173.2" y="882" fill="#e0a8ff" xml:space="preserve">github-actions</text>
+<text x="299.2" y="882" fill="#82b1ff" xml:space="preserve">.github/workflows/pr-triage.yml:1</text>
+<text x="114.4" y="901" fill="#c9d1d9" xml:space="preserve">no top-level &#x27;permissions:&#x27; block — the GITHUB_TOKEN gets the repository default (often read/write)</text>
+<text x="962.8" y="901" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ permissions: &lt;miss</text>
+<text x="30.4" y="920" fill="#89f0ff" font-weight="700" xml:space="preserve">LOW      </text>
+<text x="114.4" y="920" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR005</text>
+<text x="173.2" y="920" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="920" fill="#82b1ff" xml:space="preserve">Dockerfile:1</text>
+<text x="114.4" y="939" fill="#c9d1d9" xml:space="preserve">base image &#x27;node:latest&#x27; is not pinned to a version</text>
+<text x="559.6" y="939" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ FROM node:latest</text>
+<text x="30.4" y="958" fill="#89f0ff" font-weight="700" xml:space="preserve">LOW      </text>
+<text x="114.4" y="958" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR004</text>
+<text x="173.2" y="958" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="958" fill="#82b1ff" xml:space="preserve">Dockerfile:3</text>
+<text x="114.4" y="977" fill="#c9d1d9" xml:space="preserve">build ARG &#x27;NPM_TOKEN&#x27; is used for a secret; build args are recorded in image history</text>
+<text x="836.8" y="977" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ ARG NPM_TOKEN</text>
+<text x="30.4" y="996" fill="#89f0ff" font-weight="700" xml:space="preserve">LOW      </text>
+<text x="114.4" y="996" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR009</text>
+<text x="173.2" y="996" fill="#e0a8ff" xml:space="preserve">dockerfile    </text>
+<text x="299.2" y="996" fill="#82b1ff" xml:space="preserve">Dockerfile:7</text>
+<text x="114.4" y="1015" fill="#c9d1d9" xml:space="preserve">the whole build context is copied and no .dockerignore exists</text>
+<text x="643.6" y="1015" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">→ COPY . .</text>
+<text x="22.0" y="1053" fill="#c9d1d9" font-weight="700" xml:space="preserve">How to fix</text>
+<text x="38.8" y="1072" fill="#c9d1d9" font-weight="700" xml:space="preserve">DKR001</text>
+<text x="106.0" y="1072" fill="#c9d1d9" xml:space="preserve">Create an unprivileged user and switch to it: RUN useradd -r app &amp;&amp; USER app.</text>
+<text x="38.8" y="1091" fill="#c9d1d9" fill-opacity="0.62" xml:space="preserve">… (output truncated for the screenshot)</text>
+</g>
+</svg>
